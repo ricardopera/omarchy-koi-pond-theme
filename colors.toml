@@ -1,0 +1,32 @@
+mode = "dark"
+
+# Koi Pond: deep jade water, kohaku red, yamabuki gold, lily pads and lotus pink.
+accent = "#e8673a"
+selection = "#21403f"
+muted = "#55716e"
+
+background = "#0e1a1b"
+dark_background = "#0a1415"
+darker_background = "#070f10"
+lighter_background = "#172b2c"
+
+foreground = "#e6dfcf"
+dark_foreground = "#8aa29e"
+light_foreground = "#cdc6b6"
+bright_foreground = "#f5f0e5"
+
+red = "#de5634"
+yellow = "#e6b84f"
+orange = "#eb8f3f"
+green = "#82a85c"
+cyan = "#5fb3a8"
+blue = "#729bbd"
+magenta = "#d98aa6"
+brown = "#8f5d37"
+
+bright_red = "#f27752"
+bright_yellow = "#f3cf74"
+bright_green = "#a0c477"
+bright_cyan = "#84d0c5"
+bright_blue = "#96b9d4"
+bright_magenta = "#ecabc2"
