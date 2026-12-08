@@ -52,19 +52,6 @@ Deep jade water, kohaku red, yamabuki gold, lily-pad green and lotus pink.
 The accent is `#e8673a`, the background `#0e1a1b` and the foreground `#e6dfcf`.
 See [colors.toml](colors.toml) for the rest.
 
-## Lock Explorer design
-
-If you use [Lock Explorer](https://github.com/SirJul1337/omarchy-lock-explorer)
-rather than the Koi Pond Lock plugin, `extras/lock-explorer/KoiPond.qml` is a
-Koi Pond design for it. It plays the night loop from this theme behind the
-clock, with ripples as you type. Copy it into Lock Explorer's designs folder
-and pick it in Lock Explorer:
-
-```bash
-mkdir -p ~/.config/omarchy/lock-designs
-cp ~/.config/omarchy/themes/koi-pond/extras/lock-explorer/KoiPond.qml ~/.config/omarchy/lock-designs/
-```
-
 ## Remove
 
 ```bash
