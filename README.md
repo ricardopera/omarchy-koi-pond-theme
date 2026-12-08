@@ -6,8 +6,7 @@ two animated backgrounds, made for this theme as 45-second seamless loops:
 the pond in daylight, and the pond at night under the moon, with paper
 lanterns drifting on the water.
 
-![Koi Pond by day](backgrounds/1-koi-pond-day.jpg)
-![Koi Pond at night](backgrounds/2-koi-pond-night.jpg)
+![Koi Pond](preview.png)
 
 ## Install
 
@@ -34,6 +33,9 @@ Only one lock screen can be active. If you already use another lock plugin,
 read the plugin's README first.
 
 ## Backgrounds
+
+![Koi Pond by day](backgrounds/1-koi-pond-day.jpg)
+![Koi Pond at night](backgrounds/2-koi-pond-night.jpg)
 
 Each background ships the way Omarchy's own themes ship theirs: a still image,
 its loop in `backgrounds/loops/` and a 3-second intro in `backgrounds/intros/`.
